@@ -1,7 +1,7 @@
 import os
 
-# First draft of the entry.
-ENTRY = "Mix bergamot and orange over rose, jasmine and lychee, on patchouli, vetiver, vanilla and white musk, in alcohol and jojoba."
+# Sharpened draft: concrete details added.
+ENTRY = "10ml roller: 8ml perfumer's alcohol, 1ml jojoba. Base: patchouli, vetiver, vanilla, white musk. Heart: rose, jasmine, lychee. Top: bergamot, Sicilian orange. Rest 48 hours."
 
 
 def main():
